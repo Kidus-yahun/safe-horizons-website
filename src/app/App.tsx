@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { MotionConfig } from "motion/react";
 import { Toaster } from "@/app/components/ui/sonner";
 import { Header } from "@/app/components/Header";
 import { Footer } from "@/app/components/Footer";
@@ -37,11 +38,13 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <Header currentPage={currentPage} onNavigate={handleNavigate} />
-      <main>{renderPage()}</main>
-      <Footer />
-      <Toaster />
-    </div>
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-background">
+        <Header currentPage={currentPage} onNavigate={handleNavigate} />
+        <main>{renderPage()}</main>
+        <Footer />
+        <Toaster />
+      </div>
+    </MotionConfig>
   );
 }
