@@ -122,13 +122,17 @@ export function GetHelpPage() {
                   <strong className="text-foreground">988</strong> right away.
                 </p>
                 <div className="flex flex-wrap gap-3">
-                  <Button size="lg" className="bg-destructive hover:bg-destructive/90">
-                    <Phone className="w-5 h-5 mr-2" />
-                    Call 988
+                  <Button size="lg" className="bg-destructive hover:bg-destructive/90" asChild>
+                    <a href="tel:988">
+                      <Phone className="w-5 h-5 mr-2" />
+                      Call 988
+                    </a>
                   </Button>
-                  <Button size="lg" variant="outline">
-                    <MessageCircle className="w-5 h-5 mr-2" />
-                    Text HOME to 741741
+                  <Button size="lg" variant="outline" asChild>
+                    <a href="sms:741741?body=HOME">
+                      <MessageCircle className="w-5 h-5 mr-2" />
+                      Text HOME to 741741
+                    </a>
                   </Button>
                 </div>
               </div>
