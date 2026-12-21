@@ -1,5 +1,3 @@
-import { Heart } from "lucide-react";
-
 export function Footer() {
   return (
     <footer className="bg-muted/30 border-t border-border mt-16">
@@ -55,9 +53,6 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-border text-center">
-          <p className="text-sm text-muted-foreground flex items-center justify-center gap-2">
-            Made with <Heart className="w-4 h-4 text-primary fill-primary" /> by Saron and her team for teen mental wellness
-          </p>
           <p className="text-xs text-muted-foreground mt-2">
             © 2026 Safe Horizons. Not a substitute for professional mental health care.
           </p>
